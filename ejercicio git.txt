@@ -13,3 +13,5 @@ git -- list
 git status
 git add .
 git commit -m "este es mi primera version del archivo"
+git remoto agregar origen https://github.com/eperezg-coder/ejercicio-git.git
+git push -u origin master
