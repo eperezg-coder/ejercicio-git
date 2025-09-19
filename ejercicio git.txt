@@ -1,0 +1,15 @@
+EJERSICIO CON GIT Y GITTHUB
+
+primeros comandos
+
+Configuracion Inicial
+
+git init
+git config --global user_name "elioth perez"
+git config --global user_ema11 eperezg@inemkennedy.edu.co
+
+git -- list
+  
+git status
+git add .
+git commit -m "este es mi primera version del archivo"
